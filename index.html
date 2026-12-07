@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>GUEDENON Murielle | Dev Web, future Cyber & Cloud</title>
+    <meta name="description" content="Portfolio de GUEDENON Murielle, étudiante en Informatique de Gestion : sites web et applications, avec un objectif en cybersécurité et cloud.">
+    <meta name="theme-color" content="#0F0A00">
+
+    
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+    
+
+    
+    <div class="loader" aria-hidden="true">
+        <div class="loader__boite">
+            <p class="loader__titre">PRESS START</p>
+            <div class="loader__barre"><span></span></div>
+            <p class="loader__sous">LOADING...</p>
+        </div>
+    </div>
+
+    
+    <div class="xp" aria-hidden="true"><span id="xp-barre"></span></div>
+    <canvas id="braises" aria-hidden="true"></canvas>
+
+    <header class="nav" id="nav">
+        <a class="nav__logo" href="#hero" aria-label="Retour en haut">MG</a>
+        <nav class="nav__liens" aria-label="Navigation principale">
+            <a href="#apropos">Qui je suis</a>
+            <a href="#experience">Expérience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projets">Projets</a>
+            <a href="#diplomes">Diplômes</a>
+        </nav>
+        <a class="btn btn--petit btn--plein" href="#contact">Contact</a>
+    </header>
+
+    <main>
+
+        
+        <section class="hero" id="hero">
+            <div class="hero__joueur" data-entree style="--d:.1s">
+                <div class="hud">
+                    <div class="hud__anneau"></div>
+                    <div class="hud__anneau hud__anneau--2"></div>
+                    <div class="hud__photo">
+                        <span class="hud__initiales">MG</span>
+                        <img src="images/murielle.jpg" alt="Portrait de Murielle GUEDENON" width="400" height="400" onerror="this.remove()">
+                    </div>
+                </div>
+                <p class="niveau">NIVEAU : 12</p>
+                <div class="xp-joueur" aria-hidden="true"><span></span></div>
+            </div>
+
+            <div class="hero__texte">
+                <p class="dispo" data-entree style="--d:.2s"><span class="dispo__point"></span>DISPONIBLE - PLAYER 1</p>
+
+                <h1 class="nom" data-entree style="--d:.3s" aria-label="GUEDENON Murielle">
+                    <span class="glitch" data-text="GUEDENON" aria-hidden="true">GUEDENON</span>
+                    <span class="glitch" data-text="Murielle" aria-hidden="true">Murielle</span>
+                </h1>
+
+                <p class="phrase" data-entree style="--d:.45s"><span id="frappe">Dev Web</span><span class="caret"></span></p>
+
+                <p class="hero__intro" data-entree style="--d:.55s">
+                    Étudiante en Informatique de Gestion, je transforme vos idées en expériences web
+                    et je me prépare à sécuriser le cloud.
+                </p>
+
+                <div class="hero__boutons" data-entree style="--d:.65s">
+                    <a class="btn btn--plein pulse" href="#projets">VOIR MES PROJETS &rarr;</a>
+                    <a class="btn" href="#contact">ME CONTACTER</a>
+                </div>
+            </div>
+
+            <a class="defile" href="#apropos" data-entree style="--d:.9s">
+                <span class="defile__fleche"></span>
+                SCROLL TO PLAY
+            </a>
+        </section>
+
+        
+        <section class="section section--alt" id="apropos">
+            <div class="conteneur">
+                <h2 class="titre reveal">QUI JE <span>SUIS</span></h2>
+
+                <div class="apropos">
+                    <div class="apropos__texte">
+                        <p class="reveal">
+                            Étudiante en L3 Informatique de Gestion à l'IUT de Parakou, je conçois des sites web
+                            de la maquette à la mise en ligne. Je me prépare à rejoindre la cybersécurité
+                            et le cloud, avec un MBA en ligne de mire.
+                        </p>
+
+                        <div class="chiffres">
+                            <div class="carte chiffre reveal" style="--d:.1s">
+                                <strong>L3</strong>
+                                <span>Licence 3 Informatique de Gestion</span>
+                            </div>
+                            <div class="carte chiffre reveal" style="--d:.2s">
+                                <strong>CYBER &amp; CLOUD</strong>
+                                <span>Objectif : le diplôme</span>
+                            </div>
+                            <div class="carte chiffre reveal" style="--d:.3s">
+                                <strong>MBA</strong>
+                                <span>Master of Business Administration en cybersécurité et cloud</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="section" id="experience">
+            <div class="conteneur">
+                <h2 class="titre reveal"><span>EXPÉRIENCE</span></h2>
+                <div class="grille-exp" id="experiences"></div>
+            </div>
+        </section>
+
+        
+        <section class="section section--alt" id="skills">
+            <div class="conteneur">
+                <h2 class="titre reveal">MES <span>SKILLS</span></h2>
+                <p class="intro reveal">Chaque barre montre mon niveau réel : Maîtrisé, En progression ou Notions.</p>
+                <div class="grille-skills" id="skills-grille"></div>
+            </div>
+        </section>
+
+        
+        <section class="section" id="projets">
+            <div class="conteneur">
+                <h2 class="titre reveal">MES <span>PROJETS</span></h2>
+                <div class="projets" id="projets-liste"></div>
+            </div>
+        </section>
+
+        
+        <section class="section section--alt" id="diplomes">
+            <div class="conteneur">
+                <h2 class="titre reveal">MES <span>DIPLÔMES</span></h2>
+
+                <div class="diplomes">
+                    <article class="carte diplome reveal">
+                        <span class="etat etat--cours">EN COURS</span>
+                        <h3 class="carte__titre">Licence 3 Informatique de Gestion</h3>
+                        <p class="carte__texte">IUT de Parakou, Bénin</p>
+                    </article>
+                    <article class="carte diplome diplome--avenir reveal" style="--d:.12s">
+                        <span class="etat etat--avenir">À VENIR</span>
+                        <h3 class="carte__titre">Diplôme en cybersécurité et cloud</h3>
+                        <p class="carte__texte">Objectif après la licence</p>
+                    </article>
+                    <article class="carte diplome diplome--avenir reveal" style="--d:.24s">
+                        <span class="etat etat--avenir">À VENIR</span>
+                        <h3 class="carte__titre">Master of Business Administration</h3>
+                        <p class="carte__texte">MBA, dans le même domaine</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="section final" id="contact">
+            <div class="conteneur final__contenu">
+                <p class="final__petit reveal">GAME OVER ? <a href="#hero" class="rejouer">NON, NEW GAME</a></p>
+                <h2 class="final__titre reveal" style="--d:.1s">ET SI ON TRAVAILLAIT ENSEMBLE ?</h2>
+
+                <a class="btn btn--plein btn--geant pulse reveal" style="--d:.2s" href="#formulaire">ME CONTACTER &rarr;</a>
+
+                <ul class="reseaux reveal" id="reseaux" style="--d:.3s"></ul>
+
+                <form class="formulaire reveal" id="formulaire" style="--d:.4s" novalidate>
+                    <label for="champ-nom">Ton nom</label>
+                    <input type="text" id="champ-nom" name="nom" autocomplete="name" required>
+
+                    <label for="champ-message">Ton message</label>
+                    <textarea id="champ-message" name="message" rows="4" required></textarea>
+
+                    <button type="submit" class="btn btn--plein">ENVOYER SUR WHATSAPP</button>
+                    <p class="formulaire__statut" id="formulaire-statut" role="status"></p>
+                </form>
+            </div>
+
+            <footer class="pied">
+                <p>&copy; 2026 GUEDENON Murielle <span id="pied-email"></span></p>
+            </footer>
+        </section>
+
+    </main>
+
+    <noscript>
+        <p class="sans-js">Active JavaScript pour voir le portfolio en entier.</p>
+    </noscript>
+
+
+
+    <script src="js/donnees.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
