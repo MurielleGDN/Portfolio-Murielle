@@ -3,24 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>GUEDENON Murielle | Developpeuse Web au Bénin, future Cyber & Cloud</title>
-    <meta name="description" content="Découvrez le portfolio de GUEDENON Murielle, étudiante en Informatique de Gestion à Parakou et développeuse web. Réalisation de sites web et applications, avec un objectif en cybersécurité et cloud. Disponible pour des opportunités professionnelles et des collaborations.">
+    <title>GUEDENON Murielle | Développeuse web, future cybersécurité et cloud</title>
+    <meta name="description" content="Portfolio de GUEDENON Murielle, étudiante en Informatique de Gestion : sites web et applications, avec un cap vers la cybersécurité et le cloud.">
     <meta name="theme-color" content="#0F0A00">
-    <meta name="google-site-verification" content="3WmJ3Cz8k0cymxDrHHGgVFP3KhnWqZsN7KyGKh_GxkE" />
 
-    
-    <script>document.documentElement.classList.add('js');</script>
+    <!-- Aperçu du lien (WhatsApp, LinkedIn...) : remplace A_REMPLIR par l'adresse réelle de ton site -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="GUEDENON Murielle | Développeuse web, future cybersécurité et cloud">
+    <meta property="og:description" content="Sites et applications web, projets et compétences. Cap vers la cybersécurité et le cloud.">
+    <meta property="og:url" content="https://A_REMPLIR.netlify.app/">
+    <meta property="og:image" content="https://A_REMPLIR.netlify.app/images/apercu.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script src="js/init.js"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
-    
 
-    
+    <!-- Chargement (1 seconde maximum, géré par le CSS) -->
     <div class="loader" aria-hidden="true">
         <div class="loader__boite">
             <p class="loader__titre">PRESS START</p>
@@ -29,7 +36,6 @@
         </div>
     </div>
 
-    
     <div class="xp" aria-hidden="true"><span id="xp-barre"></span></div>
     <canvas id="braises" aria-hidden="true"></canvas>
 
@@ -40,148 +46,317 @@
             <a href="#experience">Expérience</a>
             <a href="#skills">Skills</a>
             <a href="#projets">Projets</a>
-            <a href="#diplomes">Diplômes</a>
         </nav>
         <a class="btn btn--petit btn--plein" href="#contact">Contact</a>
     </header>
 
     <main>
 
-        
+        <!-- 1. HERO -->
         <section class="hero" id="hero">
-            <div class="hero__joueur" data-entree style="--d:.1s">
+            <div class="hero__joueur" data-entree>
                 <div class="hud">
                     <div class="hud__anneau"></div>
                     <div class="hud__anneau hud__anneau--2"></div>
                     <div class="hud__photo">
                         <span class="hud__initiales">MG</span>
-                        <img src="images/murielle.jpg" alt="Portrait de Murielle GUEDENON" width="400" height="400" onerror="this.remove()">
+                        <img src="images/murielle.jpg" alt="Portrait de Murielle GUEDENON" width="400" height="400">
                     </div>
                 </div>
-                <p class="niveau">NIVEAU : 12</p>
-                <div class="xp-joueur" aria-hidden="true"><span></span></div>
+                <p class="niveau">L3 · INFO DE GESTION</p>
             </div>
 
             <div class="hero__texte">
-                <p class="dispo" data-entree style="--d:.2s"><span class="dispo__point"></span>DISPONIBLE - PLAYER 1</p>
+                <p class="dispo" data-entree><span class="dispo__point"></span>DISPONIBLE - PLAYER 1</p>
 
-                <h1 class="nom" data-entree style="--d:.3s" aria-label="GUEDENON Murielle">
+                <h1 class="nom" data-entree aria-label="GUEDENON Murielle">
                     <span class="glitch" data-text="GUEDENON" aria-hidden="true">GUEDENON</span>
                     <span class="glitch" data-text="Murielle" aria-hidden="true">Murielle</span>
                 </h1>
 
-                <p class="phrase" data-entree style="--d:.45s"><span id="frappe">Dev Web</span><span class="caret"></span></p>
+                <p class="phrase" data-entree><span id="frappe" data-phrases="Dev Web|Future Cybersécurité &amp; Cloud|Future MBA">Dev Web</span><span class="caret"></span></p>
 
-                <p class="hero__intro" data-entree style="--d:.55s">
+                <p class="hero__intro" data-entree>
                     Étudiante en Informatique de Gestion, je transforme vos idées en expériences web
                     et je me prépare à sécuriser le cloud.
                 </p>
 
-                <div class="hero__boutons" data-entree style="--d:.65s">
+                <div class="hero__boutons" data-entree>
                     <a class="btn btn--plein pulse" href="#projets">VOIR MES PROJETS &rarr;</a>
                     <a class="btn" href="#contact">ME CONTACTER</a>
                 </div>
             </div>
 
-            <a class="defile" href="#apropos" data-entree style="--d:.9s">
+            <a class="defile" href="#apropos" data-entree>
                 <span class="defile__fleche"></span>
                 SCROLL TO PLAY
             </a>
         </section>
 
-        
+        <!-- 2. QUI JE SUIS -->
         <section class="section section--alt" id="apropos">
             <div class="conteneur">
                 <h2 class="titre reveal">QUI JE <span>SUIS</span></h2>
 
                 <div class="apropos">
-                    <div class="apropos__texte">
-                        <p class="reveal">
-                            Étudiante en L3 Informatique de Gestion à l'IUT de Parakou, je conçois des sites web
-                            de la maquette à la mise en ligne. Je me prépare à rejoindre la cybersécurité
-                            et le cloud, avec un MBA en ligne de mire.
-                        </p>
+                    <p class="apropos__texte reveal">
+                        Aujourd’hui, je conçois des sites et applications web, de la maquette à la mise en ligne.
+                        Mon cap : monter en compétence vers la cybersécurité et le cloud, puis un MBA.
+                    </p>
 
-                        <div class="chiffres">
-                            <div class="carte chiffre reveal" style="--d:.1s">
-                                <strong>L3</strong>
-                                <span>Licence 3 Informatique de Gestion</span>
-                            </div>
-                            <div class="carte chiffre reveal" style="--d:.2s">
-                                <strong>CYBER &amp; CLOUD</strong>
-                                <span>Objectif : le diplôme</span>
-                            </div>
-                            <div class="carte chiffre reveal" style="--d:.3s">
-                                <strong>MBA</strong>
-                                <span>Master of Business Administration en cybersécurité et cloud</span>
-                            </div>
+                    <div class="chiffres">
+                        <div class="carte chiffre reveal d1">
+                            <strong>L3</strong>
+                            <span>Licence 3 Informatique de Gestion, IUT de Parakou</span>
                         </div>
+                        <div class="carte chiffre reveal d2">
+                            <strong>7 PROJETS</strong>
+                            <span>Sites web, application Python et applications Laravel</span>
+                        </div>
+                        <div class="carte chiffre reveal d3">
+                            <strong>CAP CYBER &amp; CLOUD</strong>
+                            <span>Puis un MBA dans ce domaine</span>
+                        </div>
+                    </div>
+
+                    <div class="carte securite reveal d2">
+                        <h3 class="carte__titre">Ce site, côté sécurité</h3>
+                        <p class="carte__texte">
+                            Pas de base de données, pas de compte, pas de script externe. Des en-têtes de sécurité
+                            (CSP, nosniff, politique de référent) sont appliqués par le fichier <code>_headers</code>.
+                        </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        
+        <!-- 3. EXPÉRIENCE -->
         <section class="section" id="experience">
             <div class="conteneur">
                 <h2 class="titre reveal"><span>EXPÉRIENCE</span></h2>
-                <div class="grille-exp" id="experiences"></div>
-            </div>
-        </section>
 
-        
-        <section class="section section--alt" id="skills">
-            <div class="conteneur">
-                <h2 class="titre reveal">MES <span>SKILLS</span></h2>
-                <p class="intro reveal">Chaque barre montre mon niveau réel : Maîtrisé, En progression ou Notions.</p>
-                <div class="grille-skills" id="skills-grille"></div>
-            </div>
-        </section>
-
-        
-        <section class="section" id="projets">
-            <div class="conteneur">
-                <h2 class="titre reveal">MES <span>PROJETS</span></h2>
-                <div class="projets" id="projets-liste"></div>
-            </div>
-        </section>
-
-        
-        <section class="section section--alt" id="diplomes">
-            <div class="conteneur">
-                <h2 class="titre reveal">MES <span>DIPLÔMES</span></h2>
-
-                <div class="diplomes">
-                    <article class="carte diplome reveal">
-                        <span class="etat etat--cours">EN COURS</span>
-                        <h3 class="carte__titre">Licence 3 Informatique de Gestion</h3>
-                        <p class="carte__texte">IUT de Parakou, Bénin</p>
+                <div class="grille-exp">
+                    <article class="carte reveal d0">
+                        <div class="exp__haut"><span class="exp__type">Projet académique</span><span class="etat etat--fini">TERMINÉ</span></div>
+                        <h3 class="carte__titre">Gestionnaire de tournois e-sport</h3>
+                        <p class="exp__date">Cursus IUT de Parakou</p>
+                        <p class="carte__texte">Application Python en binôme pour gérer les joueurs, les équipes et les tournois.</p>
+                        <p class="exp__resultat">Équipe de 2 · tableaux éliminatoires générés automatiquement</p>
                     </article>
-                    <article class="carte diplome diplome--avenir reveal" style="--d:.12s">
-                        <span class="etat etat--avenir">À VENIR</span>
-                        <h3 class="carte__titre">Diplôme en cybersécurité et cloud</h3>
-                        <p class="carte__texte">Objectif après la licence</p>
+                    <article class="carte reveal d1">
+                        <div class="exp__haut"><span class="exp__type">Projet académique</span><span class="etat etat--fini">TERMINÉ</span></div>
+                        <h3 class="carte__titre">MonBlog</h3>
+                        <p class="exp__date">Cursus IUT de Parakou</p>
+                        <p class="carte__texte">Application de blog développée en équipe avec Laravel, PHP et MySQL.</p>
+                        <p class="exp__resultat">Projet d’équipe construit avec Laravel et MySQL</p>
                     </article>
-                    <article class="carte diplome diplome--avenir reveal" style="--d:.24s">
-                        <span class="etat etat--avenir">À VENIR</span>
-                        <h3 class="carte__titre">Master of Business Administration</h3>
-                        <p class="carte__texte">MBA, dans le même domaine</p>
+                    <article class="carte reveal d2">
+                        <div class="exp__haut"><span class="exp__type">Projet perso</span><span class="etat etat--cours">EN COURS</span></div>
+                        <h3 class="carte__titre">Ce portfolio</h3>
+                        <p class="exp__date">2026</p>
+                        <p class="carte__texte">Portfolio conçu de zéro en HTML, CSS et JavaScript, hébergé sur Netlify.</p>
+                        <p class="exp__resultat">7 projets présentés</p>
                     </article>
                 </div>
             </div>
         </section>
 
-        
+        <!-- 4. SKILLS -->
+        <section class="section section--alt" id="skills">
+            <div class="conteneur">
+                <h2 class="titre reveal">MES <span>SKILLS</span></h2>
+                <p class="intro reveal">Chaque barre montre mon niveau réel : Maîtrisé, En progression ou Notions.</p>
+                <div class="grille-skills">
+                <article class="carte boite reveal d0">
+                    <h3 class="boite__titre">Développement Web</h3>
+                        <div class="skill">
+                            <div class="skill__tete"><span>HTML</span><span class="skill__niveau">Maîtrisé</span></div>
+                            <div class="barre" role="img" aria-label="HTML : Maîtrisé"><span class="n3"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>CSS</span><span class="skill__niveau">Maîtrisé</span></div>
+                            <div class="barre" role="img" aria-label="CSS : Maîtrisé"><span class="n3"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Git</span><span class="skill__niveau">Maîtrisé</span></div>
+                            <div class="barre" role="img" aria-label="Git : Maîtrisé"><span class="n3"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>JavaScript</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="JavaScript : En progression"><span class="n2"></span></div>
+                        </div>
+                    <div class="aussi">
+                        <p class="aussi__titre">Aussi dans mon parcours</p>
+                        <div class="aussi__liste"><span class="puce">PHP</span><span class="puce">SQL</span><span class="puce">Laravel</span><span class="puce">Netlify</span></div>
+                    </div>
+                </article>
+                <article class="carte boite reveal d1">
+                    <h3 class="boite__titre">Programmation</h3>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Python</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Python : En progression"><span class="n2"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Java</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Java : En progression"><span class="n2"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>C++</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="C++ : En progression"><span class="n2"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Flutter</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Flutter : En progression"><span class="n2"></span></div>
+                        </div>
+                    <div class="aussi">
+                        <p class="aussi__titre">Aussi dans mon parcours</p>
+                        <div class="aussi__liste"><span class="puce">Dart</span><span class="puce">C</span></div>
+                    </div>
+                </article>
+                <article class="carte boite reveal d2">
+                    <h3 class="boite__titre">Réseaux &amp; Systèmes</h3>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Adressage IP</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Adressage IP : En progression"><span class="n2"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Modèle OSI</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Modèle OSI : En progression"><span class="n2"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Packet Tracer</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Packet Tracer : En progression"><span class="n2"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Systèmes d’exploitation</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Systèmes d’exploitation : En progression"><span class="n2"></span></div>
+                        </div>
+                    <div class="aussi">
+                        <p class="aussi__titre">Aussi dans mon parcours</p>
+                        <div class="aussi__liste"><span class="puce">Sécurité des réseaux</span><span class="puce">Architecture des ordinateurs</span></div>
+                    </div>
+                </article>
+                <article class="carte boite reveal d3">
+                    <h3 class="boite__titre">Gestion &amp; Business</h3>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Cahier des charges</span><span class="skill__niveau">Maîtrisé</span></div>
+                            <div class="barre" role="img" aria-label="Cahier des charges : Maîtrisé"><span class="n3"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Gestion de projets</span><span class="skill__niveau">En progression</span></div>
+                            <div class="barre" role="img" aria-label="Gestion de projets : En progression"><span class="n2"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Économie d’entreprise</span><span class="skill__niveau">Maîtrisé</span></div>
+                            <div class="barre" role="img" aria-label="Économie d’entreprise : Maîtrisé"><span class="n3"></span></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill__tete"><span>Création d’entreprise</span><span class="skill__niveau">Maîtrisé</span></div>
+                            <div class="barre" role="img" aria-label="Création d’entreprise : Maîtrisé"><span class="n3"></span></div>
+                        </div>
+                    <div class="aussi">
+                        <p class="aussi__titre">Aussi dans mon parcours</p>
+                        <div class="aussi__liste"><span class="puce">Gestion d’entreprise</span><span class="puce">Économie de développement</span><span class="puce">Gestion des conflits</span></div>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROJETS -->
+        <section class="section" id="projets">
+            <div class="conteneur">
+                <h2 class="titre reveal">MES <span>PROJETS</span></h2>
+                <p class="intro reveal">Trois projets en détail, les autres en bref.</p>
+
+                <div class="projets">
+                <article class="carte proj proj--detail reveal d0">
+                    <div class="proj__image">
+                        <span class="proj__ph">Ets New Star</span>
+                        <img src="images/projets/ets-new-star.jpg" alt="Capture d’écran du site Ets New Star" width="640" height="400" loading="lazy">
+                        <span class="etat proj__etat etat--fini">EN LIGNE</span>
+                    </div>
+                    <div class="proj__corps">
+                        <h3 class="carte__titre">Ets New Star</h3>
+                        <dl class="fiche"><div class="fiche__ligne"><dt>Contexte</dt><dd>Site vitrine d’une entreprise immobilière et de construction, réalisé pour un client.</dd></div><div class="fiche__ligne"><dt>Ce qui tourne</dt><dd>Front statique (HTML, CSS, JavaScript) hébergé sur Netlify, sans base de données.</dd></div><div class="fiche__ligne"><dt>Ma part</dt><dd>Conception et développement complets du site.</dd></div><div class="fiche__ligne"><dt>Difficulté résolue</dt><dd>Affichage sur petits écrans : la mise en page a été reprise pour rester lisible sur téléphone.</dd></div></dl>
+                        <p class="proj__stack">HTML · CSS · JavaScript · Netlify</p>
+                        <div class="proj__actions"><a class="btn btn--petit btn--plein" href="https://immonewstar.netlify.app" target="_blank" rel="noopener">Voir en ligne</a></div>
+                    </div>
+                </article>
+                <article class="carte proj proj--detail reveal d1">
+                    <div class="proj__image">
+                        <span class="proj__ph">ÉRYS</span>
+                        <img src="images/projets/erys.jpg" alt="Capture d’écran de la boutique ÉRYS" width="640" height="400" loading="lazy">
+                        <span class="etat proj__etat etat--fini">EN LIGNE</span>
+                    </div>
+                    <div class="proj__corps">
+                        <h3 class="carte__titre">ÉRYS</h3>
+                        <dl class="fiche"><div class="fiche__ligne"><dt>Contexte</dt><dd>Boutique en ligne fictive (mode, parfums, accessoires), conçue pour s’entraîner à un parcours d’achat complet.</dd></div><div class="fiche__ligne"><dt>Ce qui tourne</dt><dd>Front statique : catalogue filtrable et panier dynamique. La commande part sur WhatsApp, sans paiement ni base de données.</dd></div><div class="fiche__ligne"><dt>Ma part</dt><dd>Conception et développement complets du site.</dd></div><div class="fiche__ligne"><dt>Difficulté résolue</dt><dd>Le panier : le total devait se recalculer à chaque ajout, retrait ou changement de quantité.</dd></div></dl>
+                        <p class="proj__stack">HTML · CSS · JavaScript</p>
+                        <div class="proj__actions"><a class="btn btn--petit btn--plein" href="https://muriellegdn.github.io/erys/" target="_blank" rel="noopener">Voir en ligne</a><a class="btn btn--petit" href="https://github.com/MurielleGDN/erys" target="_blank" rel="noopener">Code GitHub</a></div>
+                    </div>
+                </article>
+                <article class="carte proj proj--detail reveal d2">
+                    <div class="proj__image">
+                        <span class="proj__ph">Gestionnaire de tournois e-sport</span>
+                        <img src="images/projets/tournois.jpg" alt="Capture d’écran du gestionnaire de tournois" width="640" height="400" loading="lazy">
+                        <span class="etat proj__etat etat--fini">TERMINÉ</span>
+                    </div>
+                    <div class="proj__corps">
+                        <h3 class="carte__titre">Gestionnaire de tournois e-sport</h3>
+                        <dl class="fiche"><div class="fiche__ligne"><dt>Contexte</dt><dd>Application pour organiser des compétitions e-sport : joueurs, équipes, tournois et suivi des matchs.</dd></div><div class="fiche__ligne"><dt>Ce qui tourne</dt><dd>Application Python en programmation orientée objet, avec une base SQLite. Elle fonctionne en local, il n’y a pas de version en ligne.</dd></div><div class="fiche__ligne"><dt>Ma part</dt><dd>Réalisée en binôme.</dd></div><div class="fiche__ligne"><dt>Difficulté résolue</dt><dd>Générer les tableaux éliminatoires et faire avancer les gagnants, tour après tour, jusqu’à la finale.</dd></div></dl>
+                        <p class="proj__stack">Python · POO · SQLite</p>
+                        <div class="proj__actions"><span class="proj__bientot">Captures d’écran ci-dessus, code bientôt disponible</span></div>
+                    </div>
+                </article>
+                </div>
+
+                <div class="minis">
+                <article class="carte mini reveal d0">
+                    <div class="mini__haut"><h4 class="mini__titre">MAÏORA</h4><span class="etat etat--fini">EN LIGNE</span></div>
+                    <p class="carte__texte">Site de restaurant fictif : carte interactive, galerie et réservation de table. Front statique.</p>
+                    <p class="proj__stack">HTML · CSS · JavaScript</p>
+                    <div class="proj__actions"><a class="btn btn--petit btn--plein" href="https://muriellegdn.github.io/maiora/" target="_blank" rel="noopener">Voir en ligne</a><a class="btn btn--petit" href="https://github.com/MurielleGDN/maiora" target="_blank" rel="noopener">Code GitHub</a></div>
+                </article>
+                <article class="carte mini reveal d1">
+                    <div class="mini__haut"><h4 class="mini__titre">STOCKFLOW</h4><span class="etat etat--cours">EN COURS</span></div>
+                    <p class="carte__texte">Application de gestion de stock pour suivre les produits et les mouvements de marchandises.</p>
+                    <p class="proj__stack">PHP · Laravel · Blade · SQL</p>
+                    <div class="proj__actions"><span class="proj__bientot">En cours de développement</span></div>
+                </article>
+                <article class="carte mini reveal d2">
+                    <div class="mini__haut"><h4 class="mini__titre">MonBlog</h4><span class="etat etat--fini">PROJET DE COURS</span></div>
+                    <p class="carte__texte">Application de blog développée en équipe dans un contexte académique.</p>
+                    <p class="proj__stack">Laravel · PHP · MySQL</p>
+                    <div class="proj__actions"><span class="proj__bientot">Projet d’équipe</span></div>
+                </article>
+                <article class="carte mini reveal d3">
+                    <div class="mini__haut"><h4 class="mini__titre">MaTontine</h4><span class="etat etat--cours">PROTOTYPE</span></div>
+                    <p class="carte__texte">Prototype de gestion d’épargne collective et de crédit : rôles, paiements, historique et tableau de bord.</p>
+                    <p class="proj__stack">À compléter</p>
+                    <div class="proj__actions"><span class="proj__bientot">Prototype</span></div>
+                </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CONTACT / GAME OVER -->
         <section class="section final" id="contact">
             <div class="conteneur final__contenu">
                 <p class="final__petit reveal">GAME OVER ? <a href="#hero" class="rejouer">NON, NEW GAME</a></p>
-                <h2 class="final__titre reveal" style="--d:.1s">ET SI ON TRAVAILLAIT ENSEMBLE ?</h2>
+                <h2 class="final__titre reveal d1">ET SI ON TRAVAILLAIT ENSEMBLE ?</h2>
 
-                <a class="btn btn--plein btn--geant pulse reveal" style="--d:.2s" href="#formulaire">ME CONTACTER &rarr;</a>
+                <a class="btn btn--plein btn--geant pulse reveal d2" href="#formulaire">ME CONTACTER &rarr;</a>
 
-                <ul class="reseaux reveal" id="reseaux" style="--d:.3s"></ul>
+                <!-- Les liens contenant A_REMPLIR sont à remplacer par les tiens -->
+                <ul class="reseaux reveal d3">
+                    <li><a href="mailto:A_REMPLIR@exemple.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm1.5 2.2V8l7.5 5 7.5-5v-.8L12 12.2z"/></svg>E-mail</a></li>
+                    <li><a href="https://github.com/MurielleGDN" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/A_REMPLIR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3zM9.5 9.75h3.83v1.54h.05c.53-.96 1.84-1.97 3.78-1.97 4.04 0 4.84 2.66 4.84 6.12V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4z"/></svg>LinkedIn</a></li>
+                    <li><a href="https://wa.me/229A_REMPLIR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>WhatsApp</a></li>
+                </ul>
 
-                <form class="formulaire reveal" id="formulaire" style="--d:.4s" novalidate>
+                <form class="formulaire reveal d4" id="formulaire" data-whatsapp="229A_REMPLIR" novalidate>
                     <label for="champ-nom">Ton nom</label>
                     <input type="text" id="champ-nom" name="nom" autocomplete="name" required>
 
@@ -194,19 +369,14 @@
             </div>
 
             <footer class="pied">
-                <p>&copy; 2026 GUEDENON Murielle <span id="pied-email"></span></p>
+                <p>&copy; 2026 GUEDENON Murielle · <a href="mailto:A_REMPLIR@exemple.com">A_REMPLIR@exemple.com</a></p>
             </footer>
         </section>
 
     </main>
 
-    <noscript>
-        <p class="sans-js">Active JavaScript pour voir le portfolio en entier.</p>
-    </noscript>
+    <noscript><p class="sans-js">Active JavaScript pour profiter des animations. Le contenu reste lisible sans.</p></noscript>
 
-
-
-    <script src="js/donnees.js"></script>
     <script src="js/portfolio.js"></script>
 </body>
 </html>

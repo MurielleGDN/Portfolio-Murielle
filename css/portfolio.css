@@ -142,7 +142,7 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 .nav__liens { display: none; gap: 1.8rem; }
 
 .nav__liens a {
-    font-family: var(--police-titre); font-size: 0.72rem; font-weight: 700;
+    font-family: var(--police-titre); font-size: 0.78rem; font-weight: 700;
     letter-spacing: 0.08em; text-decoration: none; color: var(--gris);
     transition: color 0.2s, text-shadow 0.2s;
 }
@@ -246,7 +246,7 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 .etat {
     display: inline-block;
     padding: 0.2rem 0.7rem;
-    font-family: var(--police-titre); font-size: 0.62rem; font-weight: 700;
+    font-family: var(--police-titre); font-size: 0.72rem; font-weight: 700;
     letter-spacing: 0.1em;
     border-radius: 999px;
     border: 1px solid var(--orange);
@@ -415,7 +415,7 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 .defile {
     position: absolute; bottom: 1.1rem; left: 50%; translate: -50% 0;
     display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
-    font-family: var(--police-titre); font-size: 0.6rem; letter-spacing: 0.2em;
+    font-family: var(--police-titre); font-size: 0.68rem; letter-spacing: 0.2em;
     color: var(--gris); text-decoration: none;
 }
 
@@ -438,9 +438,9 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 /* =========================================================
    2. QUI JE SUIS
    ========================================================= */
-.apropos { display: grid; gap: 2rem; align-items: center; }
+.apropos { display: grid; gap: 1.6rem; }
 
-.apropos__texte > p { color: var(--gris); font-size: 1.02rem; max-width: 520px; margin-bottom: 1.5rem; }
+.apropos__texte { color: var(--gris); font-size: 1.05rem; max-width: 640px; }
 
 .chiffres { display: grid; gap: 0.8rem; }
 
@@ -450,11 +450,10 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
     font-family: var(--police-titre); font-weight: 900; font-size: 1.25rem; color: var(--orange);
 }
 
-.chiffre span { color: var(--gris); font-size: 0.85rem; }
+.chiffre span { color: var(--gris); font-size: 0.92rem; }
 
 @media (min-width: 900px) {
-    .apropos { grid-template-columns: 1fr; }
-    .chiffres { grid-template-columns: repeat(3, 1fr); }
+        .chiffres { grid-template-columns: repeat(3, 1fr); }
 }
 
 /* Cadre photo orange néon */
@@ -479,8 +478,8 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 .grille-exp { display: grid; gap: 1rem; }
 
 .exp__haut { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
-.exp__type { font-size: 0.78rem; color: var(--clair); }
-.exp__date { font-size: 0.8rem; color: var(--gris); margin-bottom: 0.6rem; }
+.exp__type { font-size: 0.86rem; color: var(--clair); }
+.exp__date { font-size: 0.86rem; color: var(--gris); margin-bottom: 0.6rem; }
 
 .exp__resultat {
     margin-top: 0.9rem; padding-top: 0.8rem;
@@ -507,7 +506,7 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
     font-size: 0.88rem; margin-bottom: 0.3rem;
 }
 
-.skill__niveau { font-size: 0.72rem; color: var(--gris); }
+.skill__niveau { font-size: 0.8rem; color: var(--gris); }
 
 .barre { height: 8px; border-radius: 8px; background: rgba(255, 107, 0, 0.16); overflow: hidden; }
 
@@ -522,11 +521,11 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 .js .boite.visible .barre span { width: var(--pc); }
 
 .aussi { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--bord); }
-.aussi__titre { font-size: 0.72rem; color: var(--gris); margin-bottom: 0.5rem; }
+.aussi__titre { font-size: 0.82rem; color: var(--gris); margin-bottom: 0.5rem; }
 .aussi__liste { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 
 .puce {
-    padding: 0.2rem 0.65rem; font-size: 0.75rem;
+    padding: 0.2rem 0.65rem; font-size: 0.82rem;
     border: 1px solid var(--bord); border-radius: 999px; color: var(--gris);
 }
 
@@ -576,10 +575,10 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 
 .proj__corps { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.1rem 1.2rem 1.3rem; flex: 1; }
 .proj__corps .carte__titre { margin: 0; }
-.proj__stack { font-size: 0.75rem; color: var(--clair); }
+.proj__stack { font-size: 0.84rem; color: var(--clair); }
 
 .proj__actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: auto; padding-top: 0.6rem; }
-.proj__bientot { font-size: 0.78rem; color: var(--gris); }
+.proj__bientot { font-size: 0.86rem; color: var(--gris); }
 
 @media (min-width: 900px) {
     .projets { display: grid; grid-template-columns: repeat(3, 1fr); overflow: visible; padding: 0; }
@@ -656,7 +655,7 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
     background: rgba(255, 107, 0, 0.05);
 }
 
-.formulaire label { font-size: 0.82rem; color: var(--gris); margin-top: 0.4rem; }
+.formulaire label { font-size: 0.9rem; color: var(--gris); margin-top: 0.4rem; }
 
 .formulaire input, .formulaire textarea {
     width: 100%; padding: 0.75rem 0.9rem;
@@ -674,7 +673,7 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
 
 .pied {
     padding: 1.6rem 0 0.4rem; text-align: center;
-    font-size: 0.82rem; color: var(--gris);
+    font-size: 0.9rem; color: var(--gris);
     border-top: 1px solid var(--bord);
 }
 
@@ -689,4 +688,61 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
     .js .reveal, .js [data-entree] { opacity: 1; transform: none; }
     .js .barre span { width: var(--pc); }
     .js .xp-joueur span { width: 75%; }
+}
+
+
+/* =========================================================
+   Retouches v2 : délais sans style en ligne, niveaux, fiches projets
+   ========================================================= */
+
+/* Délais d'apparition (remplacent les style="--d:..." qui seraient bloqués par la CSP) */
+.d0 { --d: 0s; } .d1 { --d: 0.12s; } .d2 { --d: 0.24s; } .d3 { --d: 0.36s; } .d4 { --d: 0.48s; }
+
+.hero__joueur { --d: 0.1s; }
+.dispo { --d: 0.2s; }
+.nom { --d: 0.3s; }
+.phrase { --d: 0.45s; }
+.hero__intro { --d: 0.55s; }
+.hero__boutons { --d: 0.65s; }
+.defile { --d: 0.9s; }
+
+/* Niveaux des barres : 3 = Maîtrisé, 2 = En progression, 1 = Notions */
+.barre span.n3 { --pc: 92%; }
+.barre span.n2 { --pc: 66%; }
+.barre span.n1 { --pc: 34%; }
+
+/* Note sécurité */
+.securite { max-width: 640px; }
+.securite code {
+    font-size: 0.85em; padding: 0.1rem 0.4rem; color: var(--feu);
+    border: 1px solid var(--bord); border-radius: 6px;
+}
+
+/* Fiche d'un projet : contexte, ce qui tourne, ma part, difficulté */
+.fiche { display: flex; flex-direction: column; gap: 0.7rem; }
+.fiche__ligne { display: flex; flex-direction: column; gap: 0.1rem; }
+.fiche dt {
+    font-family: var(--police-titre); font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange);
+}
+.fiche dd { color: var(--gris); font-size: 0.92rem; line-height: 1.5; }
+
+.proj--detail { flex: 0 0 86%; }
+.proj--detail .proj__corps { gap: 0.8rem; }
+.proj__etat { max-width: calc(100% - 1.4rem); }
+
+/* Autres projets en bref */
+.minis { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1.4rem; }
+.mini { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.1rem 1.2rem; }
+.mini__haut { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.6rem; }
+.mini__titre { font-family: var(--police-titre); font-size: 0.95rem; font-weight: 700; line-height: 1.3; }
+.mini .proj__actions { margin-top: auto; }
+
+@media (min-width: 700px) {
+    .minis { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 900px) {
+    .proj--detail { flex: none; }
+    .minis { grid-template-columns: repeat(4, 1fr); }
 }
