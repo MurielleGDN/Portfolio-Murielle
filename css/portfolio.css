@@ -746,3 +746,10 @@ body.curseur-actif input, body.curseur-actif textarea { cursor: text; }
     .proj--detail { flex: none; }
     .minis { grid-template-columns: repeat(4, 1fr); }
 }
+
+.projets { display: grid; grid-template-columns: 1fr; gap: 1.2rem; overflow: visible; scroll-snap-type: none; padding: 0; }
+.proj--detail { flex: none; }
+
+@media (min-width: 900px) {
+    .projets { grid-template-columns: repeat(3, 1fr); }
+}
